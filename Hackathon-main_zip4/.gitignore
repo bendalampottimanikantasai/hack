@@ -1,0 +1,24 @@
+# Secrets & API Keys
+.streamlit/secrets.toml
+.env
+*.env
+
+# Local Database & Cache
+data/*.db
+data/*.db-journal
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+pedagoscope.db
